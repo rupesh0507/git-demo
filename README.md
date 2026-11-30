@@ -1,2 +1,3 @@
 # git-demo
-This is a git demo repo Author:Rupesh Nomula
+This is a git demo repo<br>
+Author:Rupesh Nomula
